@@ -44,3 +44,4 @@ No Roblox files have been modified. They come from the official Roblox installer
 ## Credits
 
 Thanks to [Unblocked-Steam](https://github.com/prestonGarvey1/Unblocked-Steam) for the idea. The batch file and most of this repo were made with AI. Fuck ai but for unblocked roblox its ok..
+![](https://komarev.com/ghpvc/?username=kimpky)
