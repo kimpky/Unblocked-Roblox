@@ -1,6 +1,7 @@
 # Roblox-Unblocked
 
 A batch file that sets up Roblox on a Windows PC **without needing administrator rights**.
+**if the launcher is fucked, and says that critical failure or something, roblox dns is blocked, try a vpn (if you need one, https://github.com/kimpky/Unblocked-VPN)** 
 
 ## What does it do?
 
